@@ -5,7 +5,8 @@
   "main": "script.js",
   "scripts": {
     "build": "sh build.sh",
-    "test": "jest"
+    "test": "jest",
+    "start":"node server.js"
   },
   "repository": {
     "type": "git",
@@ -21,5 +22,8 @@
   "homepage": "https://github.com/Anubhav-04/webapp#readme",
   "devDependencies": {
     "jest": "^30.0.5"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
   }
 }
